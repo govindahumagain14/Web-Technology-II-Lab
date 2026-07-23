@@ -1,0 +1,4 @@
+
+WT II - Lab 1 - Install required software and platforms for local servers and scripting (PHP, IDE - VS Code, XAMPP).
+
+https://www.geeksforgeeks.org/php/different-ways-to-write-a-php-code/

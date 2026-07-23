@@ -1,0 +1,22 @@
+
+WT II - Lab 3 - Demonstrate Operators, Strings, and Control Structures. 
+--------------------------------------------------------------
+
+Q1) PHP Program to Demonstrate increment/decrement operators.
+
+Q2) PHP Program to find if the number is even or odd.
+
+Q3) PHP Program to print Student Grade using if elseif.  
+
+Q4) PHP Program To Demonstrate Switch Case.
+
+Q5) PHP Progrm To Demonstrate Ternary Operator. (Program to check if given Age is Adult or Minor)
+
+Q6) PHP Program to Concatenate two strings.
+
+Q7) PHP Program To Return the length of a String.
+
+Q8) PHP Program To Count the number of words in a string.
+
+Q9) PHP Program To Return a String in upper case, and lower case.
+

@@ -1,0 +1,24 @@
+
+WT II - Lab 4 - Simple Programs using Loops, arrays, and functions.
+------------------------------------------------------------------
+
+Q1) PHP Program To Print N Natural Numbers using for loop, while loop and do-while loop.
+
+Q2) PHP Program To Print Odd Numbers between 1 to 20 using while loop.
+
+Q3) PHP Program to Calculate the Sum of N Natural Numbers. 
+
+Q4) PHP Program to Find Factorial of a Number.
+
+Q5) PHP Program to Create and loop through indexed array. (using for loop and foreach loop)
+
+Q6) PHP Program to Create and loop through associative array. (using foreach loop)
+
+Q7) PHP Program to create and call a function to echo "Hello PHP Programmer". (with and without parameter/argument)
+
+Q8) PHP Program to add two numbers using function.
+
+Q9) PHP Program to Generate a random number beween 10 to 100.
+
+Q10) PHP Program to Return a square root of a number.
+

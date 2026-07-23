@@ -1,0 +1,18 @@
+
+WT II - Lab 2 - Demonstrate PHP Syntax, Comments, Variables and Datatypes.
+------------------------------------------------------------------
+
+Q1) PHP Program to write text "Hello World!!!" to the output.
+
+Q2) Demonstrate Different ways to write a PHP code.
+	a) Without any HTML markups
+	b) Embedding HTML markups in PHP code
+	c) Embedding PHP code in HTML
+
+Q3) PHP Program to Demonstrate the use of Comments.
+
+Q4) PHP Program to Demonstrate echo.
+
+Q5) PHP Program to Demonstrate Variables and Datatypes. 
+
+Q6) PHP Program to add two numbers.

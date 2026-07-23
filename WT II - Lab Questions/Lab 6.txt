@@ -1,0 +1,14 @@
+
+WT II - Lab 6 - Writing to file, reading from file, file upload, file include 
+-----------------------------------------------------------------------------
+
+Q1) PHP Program to demonstrate writing to file.
+	(Write a PHP script to create a text file named "msg.txt" and write "Welcome to PHP Lab." in it.)
+
+Q2) PHP Program to demonstrate reading from file.
+	(Write a PHP script to read "msg.txt" file to display file content, and file size.)
+
+Q3) PHP Program to demonstrate file include.
+
+Q4) PHP Program to demonstrate file upload.
+

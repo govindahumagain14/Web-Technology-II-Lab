@@ -1,0 +1,25 @@
+
+WT II - Lab 5 - Passing Information between pages. - Get and Post method, sessions, and cookies
+-----------------------------------------------------------------------------------------------
+
+Q1) PHP Program To Demonstrate Get Method.
+
+Q2) PHP Program To Demonstrate Post Method.
+
+Q3) PHP Program To Demonstrate Cookies. 
+	- Creating Cookies
+	- Checking Whether a Cookie Is Set Or Not
+	- Accessing Cookie Values
+	- Deleting Cookies
+
+Q4) PHP Program To Demonstrate Sessions.
+	- session start
+	- session destroy
+
+Q5) Build a login page using Post method, session, and cookies. 
+
+
+
+
+
+

@@ -1,0 +1,25 @@
+
+WT II - Lab 7 - Database connectivity, queries on database - create, read, update and delete.
+---------------------------------------------------------------------------------------------
+
+Q1) Connecting PHP to MySQL. (Connecting Server-Side Script to Database)
+
+Q2) Create a MySQL Database. (Creating database with Server-Side Script)
+
+Q3) Making queries
+
+	a) Create Table
+	b) Insert Data Into Table
+        c) Update Data in a Table
+	d) Delete Data from Table
+	
+
+Q4) Fetching Data - Select Data from Database/Table.
+
+Q5) Building Forms and control form data using queries.
+
+Q6) PHP MySQL CRUD Application - CRUD Operation in PHP MySQL.
+
+
+
+
