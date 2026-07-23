@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/html" href="student.xsl"?>
+<student>
+    <s>
+        <name>Anish Raut </name>
+        <branch>Dcom</branch>
+        <age>18</age>
+        <city>Ktm</city>
+    </s>
+    <s>
+        <name>Roshan Singh</name>
+        <branch>Dcom</branch>
+        <age>20</age>
+        <city>Bkt</city>
+    </s>
+    <s> 
+        <name>Gov Hum</name>
+        <branch>CSE</branch>
+        <age>30</age>
+        <city>DH</city>
+    </s>
+</student>

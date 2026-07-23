@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Upload Form</title>
+</head>
+<body>
+    <h2>Upload a Document or Image</h2>
+    <!-- The form sends data to upload.php via POST with multipart/form-data.
+     enctype="multipart/form-data": This tells the browser to send the file data as part of the HTTP request.-->
+    <form action="upload.php" method="POST" enctype="multipart/form-data">
+
+        Select File To Upload :
+        <input type="file" name="fileToUpload">
+        <br><br>
+        <input type="submit" name="submit" value="Upload File">
+    </form>
+</body>
+</html>
